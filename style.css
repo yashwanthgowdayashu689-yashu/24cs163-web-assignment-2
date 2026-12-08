@@ -1,0 +1,90 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.header {
+    background-color: #243b6b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.nav {
+    background-color: #182b50;
+    text-align: center;
+    padding: 15px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+.home {
+    text-align: center;
+    padding: 35px;
+    background-color: #dce8ff;
+}
+
+.events {
+    text-align: center;
+    padding: 20px;
+}
+
+.event {
+    display: inline-block;
+    background-color: white;
+    width: 230px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.registration {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.registration h2 {
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #243b6b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4268ad;
+}
+
+#result {
+    text-align: center;
+    color: green;
+}
+
+.footer {
+    background-color: #182b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
